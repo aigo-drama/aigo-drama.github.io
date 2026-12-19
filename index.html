@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>爱果短剧 | 地址发布页</title>
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="apple-touch-icon" href="./favicon.png">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #262029;
+      --muted: #746971;
+      --accent: #cf2459;
+      --line: #eee3e8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      background: radial-gradient(ellipse at 50% 0, #ffe0e8 0, #fff6f5 340px, #faf6f5 800px);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 780px; margin: 0 auto; padding: 48px 24px 48px; }
+    .brand { display: flex; flex-direction: column; align-items: center; text-align: center; margin: 0 0 28px; }
+    .brand img { width: 76px; height: 76px; border-radius: 22px; box-shadow: 0 10px 24px #dc245b29; }
+    h1 { margin: 13px 0 0; font-size: clamp(28px, 4vw, 36px); font-weight: 750; letter-spacing: .04em; line-height: 1.25; }
+    .subtitle { margin: 6px 0 0; font-size: 15px; color: var(--muted); letter-spacing: .08em; }
+    .card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 15px #57283c06;
+    }
+    .card:last-child { margin-bottom: 0; }
+    h2 { margin: 0; font-size: 19px; font-weight: 700; line-height: 1.45; white-space: pre-line; overflow-wrap: anywhere; }
+    .notice { padding: 12px 16px; background: #fff9fa; border-color: #f0cedb; text-align: center; box-shadow: none; }
+    .notice h2 { font-size: 15px; font-weight: 600; }
+    .highlight { display: inline-block; padding: 2px 7px; border: 1px solid #f0cedb; background: #fff; border-radius: 5px; color: var(--accent); font: 600 13px/1.4 ui-monospace, monospace; }
+    ul { list-style: none; padding: 0; margin: 17px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    li { min-width: 0; color: var(--muted); font-size: 16px; overflow-wrap: anywhere; white-space: pre-line; }
+    li:only-child { grid-column: 1 / -1; }
+    a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 54px;
+      gap: 12px;
+      padding: 11px 14px;
+      border: 1px solid #f0e7ea;
+      border-radius: 11px;
+      background: #fcf9fa;
+      color: #51454e;
+      text-decoration: none;
+      transition: background .15s, border-color .15s, color .15s;
+    }
+    a:hover, a:focus-visible { color: var(--accent); background: #fff0f4; border-color: #efb6c8; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .arrow { flex: 0 0 auto; color: var(--accent); font-size: 20px; }
+    .note { margin: 7px 0 0; color: var(--muted); font-size: 14px; white-space: pre-line; overflow-wrap: anywhere; }
+    .featured {
+      background: linear-gradient(115deg, #ed3e64, #be1c58 95%);
+      color: white;
+      border: 0;
+      box-shadow: 0 10px 24px #bd24592a;
+    }
+    .featured h2 { color: #fff; font-size: 16px; font-weight: 600; }
+    .featured ul { margin-top: 12px; }
+    .featured a { min-height: 66px; padding: 10px 17px; border-color: #ffffff80; background: #ffffff1a; color: white; font-size: clamp(24px, 4vw, 32px); font-weight: 700; letter-spacing: -.02em; }
+    .featured a:hover, .featured a:focus-visible { background: #ffffff35; border-color: white; }
+    .featured a:focus-visible { outline-color: white; }
+    .featured .arrow, .featured .note { color: white; }
+    @media (max-width: 600px) {
+      main { padding: 28px 16px 32px; }
+      .brand { margin-bottom: 24px; }
+      .brand img { width: 64px; height: 64px; border-radius: 19px; }
+      .card { padding: 19px 16px; border-radius: 16px; margin-bottom: 12px; }
+      .notice { padding: 12px 10px; }
+      ul { grid-template-columns: minmax(0, 1fr); margin-top: 13px; gap: 8px; }
+      a { min-height: 50px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      a { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="brand">
+      <img src="./favicon.png" width="76" height="76" alt="">
+      <h1>爱果短剧</h1>
+      <p class="subtitle">地址发布页</p>
+    </header>
+    <section class="card notice"><h2><span class="highlight">Ctrl+D</span> 收藏此页，永不迷路</h2></section>
+<section class="card featured"><h2>永久地址</h2><ul><li><a href="https://aigo.me"><span>aigo.me</span><span class="arrow" aria-hidden="true">↗</span></a></li></ul></section>
+<section class="card "><h2>永久高速线路</h2><ul><li><a href="https://aigoduanju.com"><span>aigoduanju.com</span><span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://aiguoduanju.me"><span>aiguoduanju.me</span><span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://huangguo.stream"><span>huangguo.stream</span><span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://huangguo.fyi"><span>huangguo.fyi</span><span class="arrow" aria-hidden="true">↗</span></a></li></ul></section>
+<section class="card "><h2>地址发布页</h2><p class="note">由于风控原因，网址可能变更，请保存以下地址发布页。</p><ul><li><a href="https://aigo-drama.pages.dev"><span>https://aigo-drama.pages.dev</span><span class="arrow" aria-hidden="true">↗</span></a></li><li><a href="https://duanju-dfm.pages.dev"><span>https://duanju-dfm.pages.dev</span><span class="arrow" aria-hidden="true">↗</span></a></li></ul></section>
+  </main>
+</body>
+</html>
